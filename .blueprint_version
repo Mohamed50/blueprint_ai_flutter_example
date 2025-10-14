@@ -1,0 +1,12 @@
+{
+  "blueprint_ai_version": "1.0.1",
+  "installed_at": "2025-10-13T07:39:23Z",
+  "last_updated": "2025-10-14T08:55:45Z",
+  "plugins": {
+    "blueprint-ai-distribution-flutter": {
+      "version": "1.0.1",
+      "installed_at": "2025-10-14T08:55:45Z",
+      "repo": "https://github.com/Mohamed50/blueprint-ai-distribution-flutter"
+    }
+  }
+}

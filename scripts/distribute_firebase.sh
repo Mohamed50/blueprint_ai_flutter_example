@@ -178,6 +178,7 @@ if [ "$PLATFORM" = "both" ] || [ "$PLATFORM" = "ios" ]; then
     export FIREBASE_IOS_APP_ID
 
     cd ios
+    pod install
     bundle exec fastlane staging  # or production, depending on $ENVIRONMENT
     cd ..
     echo "✅ iOS built and distributed to Firebase"

@@ -2,9 +2,9 @@
   "plugins": [
     {
       "name": "blueprint-ai-distribution-flutter",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "repo": "https://github.com/Mohamed50/blueprint-ai-distribution-flutter",
-      "installed_at": "2025-10-14T07:39:23Z",
+      "installed_at": "2025-10-14T08:55:45Z",
       "capabilities": [
         "distribution",
         "versioning",
@@ -18,5 +18,5 @@
       ]
     }
   ],
-  "last_updated": "2025-10-14T07:39:23Z"
+  "last_updated": "2025-10-14T08:55:45Z"
 }

@@ -194,6 +194,85 @@ Found 1 plugin(s):
 
 ---
 
+## Keeping Blueprint AI Up to Date
+
+Blueprint AI v1.0.1 includes an update system to keep your installation current.
+
+### Check Your Version
+
+```bash
+cat .blueprint_version
+```
+
+**Output:**
+```json
+{
+  "blueprint_ai_version": "1.0.1",
+  "installed_at": "2025-10-14T07:39:23Z",
+  "last_updated": "2025-10-14T08:40:59Z",
+  "plugins": {
+    "blueprint-ai-distribution-flutter": {
+      "version": "1.0.1",
+      "installed_at": "2025-10-14T08:55:45Z",
+      "repo": "https://github.com/Mohamed50/blueprint-ai-distribution-flutter"
+    }
+  }
+}
+```
+
+### Update Blueprint AI Core
+
+```bash
+# Preview what would be updated (recommended first)
+./scripts/blueprint_update.sh --dry-run
+
+# Apply the update
+./scripts/blueprint_update.sh
+```
+
+**What gets updated:**
+- System prompts (`ai/prompts/`)
+- Templates (`ai/templates/`)
+- QA checklists (`ai/checks/`)
+- Documentation (`ai/CONTRIBUTING.md`)
+- Scripts (`scripts/`)
+
+**What stays preserved:**
+- Your briefs (`ai/briefs/`)
+- Your session data (`ai/session/`)
+- Your architecture docs (`ai/context/`)
+- Plugin registry
+
+### Update Plugins
+
+```bash
+# Preview plugin update
+./scripts/plugin_update.sh blueprint-ai-distribution-flutter --dry-run
+
+# Apply plugin update
+./scripts/plugin_update.sh blueprint-ai-distribution-flutter
+```
+
+### Automatic Backups
+
+Every update creates a timestamped backup in `.blueprint_backup/`:
+
+```
+.blueprint_backup/
+├── 20251014_124059/              # Core update backup
+│   ├── prompts/
+│   ├── templates/
+│   └── ...
+└── plugins/
+    └── 20251014_125433_blueprint-ai-distribution-flutter/
+```
+
+### Learn More
+
+Full documentation: [UPDATE_GUIDE.md](https://github.com/Mohamed50/blueprint-ai/blob/main/docs/UPDATE_GUIDE.md)
+
+---
+
 ## Setting Up Blueprint AI in Your Project
 
 Want to use Blueprint AI in your own Flutter project? Follow these steps:
