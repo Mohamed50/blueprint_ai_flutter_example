@@ -1,0 +1,18 @@
+## v1.1.0 - 2025-10-14
+
+### 🐛 Fixed
+- [BR-001] Bug fix
+
+### ✨ Added
+- add user profile screen
+- add dark mode support
+- fix(BR-001): improve dark mode icon contrast
+- refactor(TD-001): migrate to provider state management
+- docs: update session tracking
+- docs: add example briefs (BR-001, FR-001, TD-001)
+
+### 🔧 Changed
+- migrate to provider state management
+- docs: update session tracking
+- docs: add example briefs (BR-001, FR-001, TD-001)
+
