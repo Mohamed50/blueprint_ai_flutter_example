@@ -10,6 +10,7 @@ This repository demonstrates how to use [Blueprint AI](https://github.com/Mohame
 
 ✅ **Complete Blueprint AI Setup**
 - Core system installation
+- **NEW (v1.0.2):** Automatic Claude Code integration
 - Distribution Plugin integration
 - Brief-based workflow
 - Session tracking
@@ -21,6 +22,12 @@ This repository demonstrates how to use [Blueprint AI](https://github.com/Mohame
 - Automated version bumping
 - Release notes generation
 - Complete distribution workflow
+
+✅ **v1.0.2 Features**
+- **Automatic Claude Code loading** - Zero-configuration startup
+- **Optional shell integration** - Terminal notifications
+- Coding guidelines generation
+- Enhanced migration analysis
 
 ✅ **v1.0.1 Validation**
 - Plugin registration working correctly
@@ -78,10 +85,26 @@ refactor(TD-001): migrate to provider state management
    flutter pub get
    ```
 
-3. **Explore the structure:**
+3. **Start using Claude Code (NEW in v1.0.2!):**
+   ```bash
+   claude
+   ```
+
+   **That's it!** Claude will automatically:
+   - 🚀 Load Blueprint AI configuration
+   - 📊 Show project summary
+   - 💡 Recommend next task
+   - ✅ Be ready for your commands
+
+   **Zero configuration. Completely automatic.**
+
+4. **Explore the structure:**
    ```bash
    # View briefs
    ls -la ai/briefs/
+
+   # Check automatic loading file
+   cat .claude/prompt.md
 
    # Check installed plugins
    ./scripts/plugin_list.sh
@@ -96,6 +119,8 @@ refactor(TD-001): migrate to provider state management
 
 ```
 blueprint-ai-flutter-example/
+├── .claude/                     # Claude Code integration (v1.0.2)
+│   └── prompt.md               # Automatic bootstrap loader
 ├── ai/                          # Blueprint AI Core
 │   ├── briefs/                  # Bug & feature briefs
 │   │   ├── BR-001.md           # Example bug report
@@ -106,6 +131,9 @@ blueprint-ai-flutter-example/
 │   │   ├── BLOCKERS.md
 │   │   └── DECISIONS.md
 │   ├── prompts/                 # AI prompts
+│   │   ├── claude_bootstrap.md # Bootstrap configuration
+│   │   ├── generate_coding_guidelines.md # NEW in v1.0.2
+│   │   └── migration_analysis.md
 │   └── templates/               # Commit & PR templates
 ├── scripts/                     # Automation scripts
 │   ├── analyze_commits.sh      # Analyze git commits
@@ -522,13 +550,21 @@ Ideas for improvements:
 
 **Blueprint AI** - Created to manage 210+ releases of a production Flutter app
 
-**This Example** - Demonstrates v1.0.1 with all bug fixes and enhancements
+**This Example** - Demonstrates v1.0.2 with automatic Claude Code integration
 
 ---
 
-**Version:** 1.1.0
+**Version:** 1.2.0
+**Blueprint AI:** v1.0.2
 **Last Updated:** 2025-10-14
 **Status:** ✅ Production Ready
+
+**New in v1.0.2:**
+- 🤖 Automatic Claude Code integration (.claude/prompt.md)
+- 📘 Optional shell notifications
+- 🎯 Coding guidelines generation
+- 🔄 Enhanced migration analysis
+- ✨ Zero-configuration startup
 
 ---
 
